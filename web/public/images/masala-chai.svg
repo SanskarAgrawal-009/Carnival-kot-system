@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="28" fill="#FFF9F8"/>
+  <ellipse cx="100" cy="162" rx="46" ry="10" fill="#FBE3E6"/>
+  <!-- Steam wisps -->
+  <path d="M82 62 Q74 48 84 36" fill="none" stroke="#C8102E" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  <path d="M102 58 Q94 42 104 30" fill="none" stroke="#C8102E" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M120 62 Q112 48 122 36" fill="none" stroke="#C8102E" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  <!-- Kulhad clay cup -->
+  <polygon points="66,82 134,82 122,154 78,154" fill="#B85D3B"/>
+  <ellipse cx="100" cy="82" rx="34" ry="10" fill="#8C3B2B"/>
+  <ellipse cx="100" cy="84" rx="29" ry="8" fill="#D4956A"/>
+  <!-- Chai surface highlight -->
+  <ellipse cx="94" cy="83" rx="12" ry="3" fill="#E8B88E" opacity="0.7"/>
+  <!-- Rim -->
+  <path d="M66 82 Q100 94 134 82" fill="none" stroke="#A04B2C" stroke-width="3"/>
+</svg>

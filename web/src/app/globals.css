@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+:root {
+  --wine: #5C0A17;
+  --wine-hover: #701020;
+  --holly: #C8102E;
+  --holly-hover: #A90D26;
+  --rose: #FBE3E6;
+  --rose-border: #F5C2C9;
+  --snow: #FFF9F8;
+  --white: #FFFFFF;
+  --ink: #24090D;
+  --grey: #7D6A6D;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--rose);
+  color: var(--ink);
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Candy-cane stripe border on main Generate KOT button */
+.candy-cane-btn {
+  position: relative;
+  background-color: var(--holly);
+  color: #FFFFFF;
+  border-radius: 9999px;
+  padding: 5px;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #C8102E 0px,
+    #C8102E 10px,
+    #FFFFFF 10px,
+    #FFFFFF 18px
+  );
+  box-shadow: 0 8px 20px rgba(200, 16, 46, 0.28);
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.candy-cane-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(200, 16, 46, 0.36);
+}
+
+.candy-cane-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.candy-cane-btn-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 46px;
+  border-radius: 9999px;
+  background-color: var(--holly);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+/* Subtle snowfall animation for Overview */
+@keyframes snowfall {
+  0% {
+    transform: translateY(-10px) translateX(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(140px) translateX(12px);
+    opacity: 0;
+  }
+}
+
+.snowflake {
+  animation: snowfall var(--snow-duration, 7s) linear infinite;
+  animation-delay: var(--snow-delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowflake,
+  .candy-cane-btn {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Printable KOT slip styling */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  #printable-kot-slip,
+  #printable-kot-slip * {
+    visibility: visible !important;
+  }
+  #printable-kot-slip {
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 80mm !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    padding: 12px !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="28" fill="#FFF9F8"/>
+  <ellipse cx="100" cy="166" rx="44" ry="10" fill="#FBE3E6"/>
+  <!-- Straw -->
+  <path d="M114 34 L106 80" stroke="#C8102E" stroke-width="6" stroke-linecap="round"/>
+  <!-- Tall glass -->
+  <polygon points="70,64 130,64 120,160 80,160" fill="#6F4E37"/>
+  <polygon points="73,68 127,68 124,96 76,96" fill="#C49A6C"/>
+  <!-- Froth top -->
+  <ellipse cx="100" cy="64" rx="31" ry="11" fill="#F5E6D3"/>
+  <circle cx="90" cy="60" r="9" fill="#FFFDF9"/>
+  <circle cx="108" cy="59" r="10" fill="#FFFDF9"/>
+  <!-- Chocolate drizzle -->
+  <path d="M84 62 Q96 70 108 60" fill="none" stroke="#3D2314" stroke-width="3" stroke-linecap="round"/>
+  <!-- Glass highlight -->
+  <line x1="78" y1="74" x2="85" y2="152" stroke="#FFFFFF" stroke-width="3" opacity="0.45" stroke-linecap="round"/>
+</svg>

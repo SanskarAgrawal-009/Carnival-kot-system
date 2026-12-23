@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="28" fill="#FFF9F8"/>
+  <ellipse cx="100" cy="154" rx="72" ry="15" fill="#FBE3E6"/>
+  <ellipse cx="100" cy="136" rx="70" ry="26" fill="#FFFFFF" stroke="#F5C2C9" stroke-width="3"/>
+  <!-- Kulche breads -->
+  <ellipse cx="126" cy="116" rx="34" ry="22" fill="#E8B468" transform="rotate(-12 126 116)"/>
+  <ellipse cx="124" cy="114" rx="26" ry="15" fill="#F6CA86" transform="rotate(-12 124 114)"/>
+  <circle cx="116" cy="110" r="2.5" fill="#2D8A4E"/>
+  <circle cx="132" cy="116" r="2" fill="#5C0A17"/>
+  <!-- Chole bowl -->
+  <circle cx="74" cy="122" r="28" fill="#5C0A17"/>
+  <circle cx="74" cy="118" r="23" fill="#8C3B2B"/>
+  <circle cx="67" cy="116" r="4" fill="#B85D3B"/>
+  <circle cx="78" cy="112" r="4" fill="#C46D45"/>
+  <circle cx="74" cy="124" r="4" fill="#B85D3B"/>
+  <circle cx="83" cy="121" r="3.5" fill="#C46D45"/>
+  <!-- Onion rings -->
+  <circle cx="96" cy="138" r="7" fill="none" stroke="#C8102E" stroke-width="2.5"/>
+</svg>
